@@ -1,0 +1,67 @@
+<style>
+   body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f2f2f2;
+    margin: 0;
+}
+
+
+form {
+    width: 350px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    font-size: 18px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    font-size: 16px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    background-color: hsl(9, 99%, 29%);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #941701;
+}
+</style>
+
+
+
+<form action="index.html" method="POST">
+    <!-- Campo de Nome -->
+    <label for="nome">Nome:</label>
+    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+
+    <br><br>
+
+    <!-- Campo de Email -->
+    <label for="email">E-mail:</label>
+    <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+
+    <br><br>
+
+    <!-- Campo de senha -->
+     <label for="senha">Senha:</label>
+     <input type="password">
+
+     <br><br>
+     
+    <!-- Botão de Envio -->
+    <button type="submit">Enviar</button>
+</form>
